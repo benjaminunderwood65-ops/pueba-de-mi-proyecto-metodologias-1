@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Index</title>
+    <style>
+        body {
+            background-color: rgb(0, 157, 53);
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: rgb(0, 0, 0);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background-color: rgba(0, 0, 0, 0.3);
+            padding: 15px 30px;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        header img {
+            width: 75px;
+            height: 75px;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 18px;
+            padding: 8px 12px;
+            border-radius: 8px;
+            transition: background-color 0.3s;
+        }
+
+        nav a:hover {
+            background-color: rgba(255, 255, 255, 0.25);
+        }
+
+        .info-hora {
+            margin-left: auto;
+            color: white;
+            text-align: right;
+            padding: 5px 10px;
+            background-color: rgba(0, 0, 0, 0.2);
+            border-radius: 5px;
+            min-width: 200px;
+        }
+
+        .tema {
+            background-color: white;
+            border: 2px solid #2c3e50;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px auto;
+            width: 80%;
+            flex: 1; 
+        }
+
+        .tema h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        .tema h2 {
+            color: #1f618d;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 5px;
+            text-align: center;
+        }
+
+        .barra-inferior {
+            background-color: rgb(0, 157, 53);
+            color: white;
+            padding: 20px;
+            margin-top: auto; 
+            width: 100%;
+        }
+
+        .contenido-barra {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .info-enlaces {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .info-enlaces a {
+            color: #4fc3f7;
+            text-decoration: none;
+            padding: 5px 0;
+            transition: color 0.3s;
+            font-size: 14px;
+        }
+
+        .info-enlaces a:hover {
+            color: white;
+            text-decoration: underline;
+        }
+
+        .info-texto {
+            color: #b0bec5;
+            font-size: 14px;
+            text-align: right;
+        }
+
+        
+        #contador-visitas {
+            font-weight: bold;
+            color: #4fc3f7;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo del cecytem.png" alt="Logo CECyTEM">
+
+        <nav>
+            <a href="Lengua y comunicacion.html">Lengua y comunicación</a>
+            <a href="ecosistemas.html">Ecosistemas</a>
+            <a href="orientacion.html">Orientación</a>
+            <a href="metodologias.html">Metodologías</a>
+            <a href="cuestionarios.html">Cuestionarios</a>
+        </nav>
+        
+        <div class="info-hora">
+            <div>Hora actual: <span id="hora"></span></div>
+            <div>Hoy es: <span id="fecha"></span></div>
+            <div>Visitas: <span id="contador-visitas">0</span></div>
+        </div>
+    </header>
+
+    <div class="tema">
+        <h1>CECyTEM</h1>
+        <h2>Misión</h2>
+        <p>Formar estudiantes de nivel medio superior con una educación científica, tecnológica y humanista de calidad, que desarrollen competencias profesionales y valores, para integrarse de manera responsable y productiva a la sociedad y al sector laboral, contribuyendo al desarrollo del Estado de México y del país.</p>
+        
+        <h2>Visión</h2>
+        <p>Ser una institución de educación media superior reconocida por su calidad educativa, pertinencia tecnológica e innovación, que forme egresados competentes, éticos y comprometidos con el desarrollo social, económico y sustentable.</p>
+        
+        <h2>Valores</h2>
+        <ul>
+            <li>Responsabilidad</li>
+            <li>Respeto</li>
+            <li>Honestidad</li>
+            <li>Trabajo en equipo</li>
+            <li>Compromiso</li>
+            <li>Disciplina</li>
+            <li>Equidad</li>
+            <li>Solidaridad</li>
+            <li>Lealtad</li>
+            <li>Superación personal</li>
+        </ul>
+    </div>
+
+    <div class="barra-inferior">
+        <div class="contenido-barra">
+            <div class="info-enlaces">
+                <a href="https://cecytem.edomex.gob.mx/">Página oficial del CECyTEM</a>
+                <a href="https://cecytem.mx/deo/gui/NavigatorAvaliable.jsp?if1K2IS6i1E_jspread_=LHLhgm5f/fgYX_A2psljspread_mlJoGmsg_jspread__jspread_&warning=xpMmgMo/R18_jspread_&page=5ZE6zmDzEi0_jspread_">Ir al DEO</a>
+                <a href="https://www.bing.com/maps/search?name=CECYTEM+CUAUTITLAN&trfc=&mepi=0%7E%7EEmbedded%7ELargeMapLink&FORM=MPSRPL&style=r&q=CECYTEM+CUAUTITLAN&ss=id.ypid%3AYN9001x9523385196923079272&ppois=19.684589385986328_-99.16261291503906_CECYTEM+CUAUTITLAN&cp=19.684589%7E-99.162613&lvl=15">Ubicación del Cecytem</a>
+            </div>
+            
+            <div class="info-texto">
+                <p>Teléfono: 55 2064 6219</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        
+        function actualizarHora() {
+            const ahora = new Date();
+            document.getElementById("hora").textContent =
+                ahora.toLocaleTimeString();
+        }
+
+        setInterval(actualizarHora, 1000);
+        actualizarHora();
+
+       
+        const hoy = new Date();
+        const opciones = {
+            weekday: 'long',
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric'
+        };
+
+        document.getElementById("fecha").textContent =
+            hoy.toLocaleDateString("es-MX", opciones);
+
+       
+        function actualizarContador() {
+            
+            let visitas = localStorage.getItem('visitasCecytem');
+            
+           
+            if (!visitas) {
+                visitas = 0;
+            } else {
+                visitas = parseInt(visitas);
+            }
+            
+           
+            visitas++;
+            
+            localStorage.setItem('visitasCecytem', visitas);
+            
+            document.getElementById('contador-visitas').textContent = visitas;
+           
+            localStorage.setItem('ultimaVisita', new Date().toLocaleString());
+        }
+       
+        window.onload = function() {
+            actualizarContador();
+        };
+        /*
+        async function actualizarContadorAPI() {
+            try {
+                const response = await fetch('https://api.countapi.xyz/hit/cecytem-pagina/visitas');
+                const data = await response.json();
+                document.getElementById('contador-visitas').textContent = data.value;
+            } catch (error) {
+                
+                let visitas = localStorage.getItem('visitasCecytem') || 0;
+                visitas = parseInt(visitas) + 1;
+                localStorage.setItem('visitasCecytem', visitas);
+                document.getElementById('contador-visitas').textContent = visitas;
+            }
+        }
+        window.onload = function() {
+            actualizarContadorAPI();
+            
+        };
+        */
+    </script>
+
+</body>
+</html>
